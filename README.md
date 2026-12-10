@@ -1,7 +1,10 @@
 # Market Regime Framework
+##  [Fabio Baruffa](https://fabiobaruffa.com) — The Quantitative Edge
 
 A multi-signal market regime detection and backtesting framework that classifies the market into Risk ON, Risk OFF, and Cautious states, then sizes a SPY position accordingly and evaluates performance against a buy-and-hold benchmark.
 
+[![Blog](https://img.shields.io/badge/Blog-The%20Quantitative%20Edge-185FA5)](https://fabiobaruffa.com)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ---
 
 ## Motivation
